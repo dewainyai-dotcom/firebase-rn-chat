@@ -6,12 +6,12 @@ import { FirebaseAppProvider, AuthProvider } from "reactfire";
 import { getMmkvPersistence } from "@/modules/firebase/utils/auth-mmkv-persistence";
 
 const firebaseConfig = {
-  apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
-  appId: process.env.EXPO_PUBLIC_FIREBASE_APP_ID,
-  authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
-  databaseURL: process.env.EXPO_PUBLIC_FIREBASE_DATABASE_URL,
-  messagingSenderId: process.env.EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
-  projectId: process.env.EXPO_PUBLIC_FIREBASE_PROJECT_ID,
+  apiKey: "AIzaSyALCnbwSJCJnUs1lxP9CtXbaNTPmLWbV-M",
+  authDomain: "studio-3954462211-7b8e4.firebaseapp.com",
+  projectId: "studio-3954462211-7b8e4",
+  storageBucket: "studio-3954462211-7b8e4.firebasestorage.app",
+  messagingSenderId: "458499460543",
+  appId: "1:458499460543:web:d21ceb541e8a96f113e50a"
 };
 
 export const firebaseApp = getApps().length
